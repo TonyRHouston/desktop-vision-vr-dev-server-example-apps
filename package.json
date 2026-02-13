@@ -16,7 +16,7 @@
   "author": "Vali Ventures LLC",
   "license": "ISC",
   "devDependencies": {
-    "hbs-cli": "^1.4.0",
+    "hbs-cli": "^1.4.1",
     "http-server": "^14.0.0"
   }
 }
